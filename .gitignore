@@ -1,0 +1,38 @@
+# build output and caches
+node_modules/
+dist/
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+
+# uploaded files and the SQLite file of a running server
+backend/data/
+
+# secrets: never commit these
+.env
+.env.*
+*.pem
+*.key
+rootkey*
+client_secret*.json
+credentials*.json
+token*.json
+
+# large or not openly licensed data (see datasets/README.md for where to get them)
+datasets/big/
+datasets/superstore.csv
+datasets/extra/*/
+
+# local notes for AI assistants
+CLAUDE.md
+claude/
+
+# editor and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+~$*

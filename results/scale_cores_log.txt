@@ -1,0 +1,15 @@
+   10,000 rows | 1 core |   0.9 MB file | total   1.06 s (load 0.02, profile 0.20, clean 0.50, analyze 0.15, rank 0.04, recommend 0.07, dashboard 0.09) | peak memory 89 MB
+   10,000 rows | 2 cores |   0.9 MB file | total   1.24 s (load 0.02, profile 0.23, clean 0.54, analyze 0.18, rank 0.06, recommend 0.08, dashboard 0.11) | peak memory 90 MB
+    speed-up 0.85x (cleaning 0.93x); same cleaning report: True
+  100,000 rows | 1 core |   9.0 MB file | total   5.38 s (load 0.16, profile 1.09, clean 2.77, analyze 0.66, rank 0.16, recommend 0.25, dashboard 0.30) | peak memory 184 MB
+  100,000 rows | 2 cores |   9.0 MB file | total   5.06 s (load 0.14, profile 0.91, clean 2.51, analyze 0.73, rank 0.18, recommend 0.27, dashboard 0.31) | peak memory 186 MB
+    speed-up 1.06x (cleaning 1.10x); same cleaning report: True
+  250,000 rows | 1 core |  22.4 MB file | total  12.29 s (load 0.37, profile 2.28, clean 6.57, analyze 1.50, rank 0.39, recommend 0.57, dashboard 0.61) | peak memory 251 MB
+  250,000 rows | 2 cores |  22.4 MB file | total  10.62 s (load 0.29, profile 1.75, clean 5.43, analyze 1.62, rank 0.35, recommend 0.50, dashboard 0.66) | peak memory 251 MB
+    speed-up 1.16x (cleaning 1.21x); same cleaning report: True
+  500,000 rows | 1 core |  44.8 MB file | total  24.26 s (load 0.64, profile 4.53, clean 12.99, analyze 3.19, rank 0.71, recommend 1.02, dashboard 1.17) | peak memory 416 MB
+  500,000 rows | 2 cores |  44.8 MB file | total  22.35 s (load 0.60, profile 3.76, clean 12.15, analyze 2.96, rank 0.69, recommend 0.99, dashboard 1.19) | peak memory 416 MB
+    speed-up 1.09x (cleaning 1.07x); same cleaning report: True
+1,000,000 rows | 1 core |  89.6 MB file | total  49.48 s (load 1.17, profile 8.98, clean 26.88, analyze 6.13, rank 1.45, recommend 2.14, dashboard 2.71) | peak memory 787 MB
+1,000,000 rows | 2 cores |  89.6 MB file | total  41.64 s (load 1.41, profile 6.85, clean 22.21, analyze 5.60, rank 1.35, recommend 1.89, dashboard 2.32) | peak memory 788 MB
+    speed-up 1.19x (cleaning 1.21x); same cleaning report: True

@@ -1,0 +1,323 @@
+[
+  {
+    "file": "hotel_bookings.csv",
+    "problems": [],
+    "upload_s": 3.48,
+    "rows": 119390,
+    "cols": 32,
+    "types": {
+      "hotel": "categorical",
+      "is_canceled": "categorical",
+      "lead_time": "numeric",
+      "arrival_date_year": "categorical",
+      "arrival_date_month": "categorical",
+      "arrival_date_week_number": "categorical",
+      "arrival_date_day_of_month": "categorical",
+      "stays_in_weekend_nights": "numeric",
+      "stays_in_week_nights": "numeric",
+      "adults": "numeric",
+      "children": "numeric",
+      "babies": "numeric",
+      "meal": "categorical",
+      "country": "region",
+      "market_segment": "categorical",
+      "distribution_channel": "categorical",
+      "is_repeated_guest": "categorical",
+      "previous_cancellations": "numeric",
+      "previous_bookings_not_canceled": "numeric",
+      "reserved_room_type": "categorical",
+      "assigned_room_type": "categorical",
+      "booking_changes": "numeric",
+      "deposit_type": "categorical",
+      "agent": "categorical",
+      "company": "categorical",
+      "days_in_waiting_list": "numeric",
+      "customer_type": "categorical",
+      "adr": "numeric",
+      "required_car_parking_spaces": "numeric",
+      "total_of_special_requests": "numeric",
+      "reservation_status": "categorical",
+      "reservation_status_date": "datetime"
+    },
+    "time_series": {
+      "is_time_series": false,
+      "time_column": null,
+      "group_column": null,
+      "frequency": null,
+      "median_step_days": null,
+      "business_days_only": false,
+      "reason": "time values repeat (records such as transactions, not a series)"
+    },
+    "dashboard_s": 12.64,
+    "template": "time",
+    "candidates": 306,
+    "kpis": [
+      "Total previous_bookings_not_canceled: 16.1K",
+      "Average lead_time: 79.9",
+      "Average agent: 99.7",
+      "Highest deposit_type by total previous_bookings_not_canceled: No Deposit",
+      "Fixes made during cleaning: 174,068"
+    ],
+    "charts": [
+      {
+        "section": "trends",
+        "type": "line",
+        "title": "previous_bookings_not_canceled rose 796% from the first 5 months to the last 5",
+        "warnings": 0
+      },
+      {
+        "section": "trends",
+        "type": "line",
+        "title": "previous_cancellations fell 31% from 2016 to 2017",
+        "warnings": 0
+      },
+      {
+        "section": "comparisons",
+        "type": "bar",
+        "title": "No Deposit has the highest total previous_bookings_not_canceled",
+        "warnings": 0
+      },
+      {
+        "section": "comparisons",
+        "type": "bar",
+        "title": "Resort Hotel has the highest average agent",
+        "warnings": 1
+      },
+      {
+        "section": "distributions",
+        "type": "histogram",
+        "title": "96% of previous_bookings_not_canceled values are 0",
+        "warnings": 0
+      },
+      {
+        "section": "distributions",
+        "type": "histogram",
+        "title": "90% of children values are 0",
+        "warnings": 0
+      },
+      {
+        "section": "relationships",
+        "type": "scatter",
+        "title": "lead_time and stays_in_week_nights weakly rise together",
+        "warnings": 0
+      }
+    ],
+    "recommend_top10": [
+      "bar: No Deposit has the highest total previous_bookings_not_canceled",
+      "choropleth: PRT has the highest total previous_bookings_not_canceled",
+      "bar: BB has the highest total previous_bookings_not_canceled",
+      "line: previous_cancellations fell 31% from 2016 to 2017",
+      "histogram: 90% of children values are 0",
+      "histogram: 74% of adults values are 2",
+      "grouped_bar: Number of rows by market_segment and distribution_channel",
+      "line: booking_changes rose 16% from 2016 to 2017",
+      "scatter: lead_time and stays_in_week_nights weakly rise together",
+      "multiline: lead_time rose 16% from 2016 to 2017"
+    ],
+    "interactions_ok": {
+      "templates": 4,
+      "swaps": 10,
+      "aggs": 12,
+      "details": 7
+    }
+  },
+  {
+    "file": "telco.csv",
+    "problems": [],
+    "upload_s": 0.31,
+    "rows": 7043,
+    "cols": 21,
+    "types": {
+      "customerID": "identifier",
+      "gender": "categorical",
+      "SeniorCitizen": "categorical",
+      "Partner": "categorical",
+      "Dependents": "categorical",
+      "tenure": "numeric",
+      "PhoneService": "categorical",
+      "MultipleLines": "categorical",
+      "InternetService": "categorical",
+      "OnlineSecurity": "categorical",
+      "OnlineBackup": "categorical",
+      "DeviceProtection": "categorical",
+      "TechSupport": "categorical",
+      "StreamingTV": "categorical",
+      "StreamingMovies": "categorical",
+      "Contract": "categorical",
+      "PaperlessBilling": "categorical",
+      "PaymentMethod": "categorical",
+      "MonthlyCharges": "numeric",
+      "TotalCharges": "numeric",
+      "Churn": "categorical"
+    },
+    "time_series": {
+      "is_time_series": false,
+      "time_column": null,
+      "group_column": null,
+      "frequency": null,
+      "median_step_days": null,
+      "business_days_only": false,
+      "reason": "no time column with numeric measures"
+    },
+    "dashboard_s": 1.7,
+    "template": "category",
+    "candidates": 244,
+    "kpis": [
+      "Total TotalCharges: 16.1M",
+      "Average MonthlyCharges: 64.8",
+      "Average tenure: 32.4",
+      "Highest PhoneService by total TotalCharges: PhoneService = Yes",
+      "Fixes made during cleaning: 11"
+    ],
+    "charts": [
+      {
+        "section": "comparisons",
+        "type": "bar",
+        "title": "PhoneService = Yes has the highest total TotalCharges",
+        "warnings": 0
+      },
+      {
+        "section": "comparisons",
+        "type": "bar",
+        "title": "Fiber optic has the highest average MonthlyCharges",
+        "warnings": 0
+      },
+      {
+        "section": "comparisons",
+        "type": "grouped_bar",
+        "title": "Number of rows by StreamingTV and StreamingMovies",
+        "warnings": 0
+      },
+      {
+        "section": "distributions",
+        "type": "histogram",
+        "title": "Most TotalCharges values are between 402 and 3.8K",
+        "warnings": 0
+      },
+      {
+        "section": "relationships",
+        "type": "scatter",
+        "title": "tenure and TotalCharges strongly rise together",
+        "warnings": 0
+      },
+      {
+        "section": "relationships",
+        "type": "corr_heatmap",
+        "title": "tenure and TotalCharges are the most closely related pair (r = 0.89)",
+        "warnings": 0
+      }
+    ],
+    "recommend_top10": [
+      "bar: PhoneService = Yes has the highest total TotalCharges",
+      "bar: Fiber optic has the highest average MonthlyCharges",
+      "scatter: tenure and TotalCharges strongly rise together",
+      "scatter: MonthlyCharges and TotalCharges clearly rise together",
+      "grouped_bar: Number of rows by StreamingTV and StreamingMovies",
+      "grouped_bar: Number of rows by DeviceProtection and StreamingMovies",
+      "corr_heatmap: tenure and TotalCharges are the most closely related pair (r = 0.89)",
+      "donut: PhoneService = Yes makes up 90% of rows",
+      "donut: SeniorCitizen = 0 makes up 84% of rows",
+      "histogram: Most MonthlyCharges values are between 35.5 and 89.8"
+    ],
+    "interactions_ok": {
+      "templates": 4,
+      "swaps": 6,
+      "aggs": 6,
+      "details": 4
+    }
+  },
+  {
+    "file": "vgsales.csv",
+    "problems": [],
+    "upload_s": 0.32,
+    "rows": 16598,
+    "cols": 11,
+    "types": {
+      "Rank": "identifier",
+      "Name": "text",
+      "Platform": "categorical",
+      "Year": "datetime",
+      "Genre": "categorical",
+      "Publisher": "text",
+      "NA_Sales": "numeric",
+      "EU_Sales": "numeric",
+      "JP_Sales": "numeric",
+      "Other_Sales": "numeric",
+      "Global_Sales": "numeric"
+    },
+    "time_series": {
+      "is_time_series": false,
+      "time_column": null,
+      "group_column": null,
+      "frequency": null,
+      "median_step_days": null,
+      "business_days_only": false,
+      "reason": "time values repeat (records such as transactions, not a series)"
+    },
+    "dashboard_s": 0.87,
+    "template": "time",
+    "candidates": 41,
+    "kpis": [
+      "Total Other_Sales: 798",
+      "Total Global_Sales: 8.92K",
+      "Total EU_Sales: 2.43K",
+      "Fixes made during cleaning: 334"
+    ],
+    "charts": [
+      {
+        "section": "trends",
+        "type": "line",
+        "title": "Other_Sales rose 2322% from 1981 to 2016",
+        "warnings": 0
+      },
+      {
+        "section": "trends",
+        "type": "line",
+        "title": "EU_Sales rose 1265% from 1981 to 2016",
+        "warnings": 0
+      },
+      {
+        "section": "comparisons",
+        "type": "bar",
+        "title": "PS3 has the highest total EU_Sales",
+        "warnings": 0
+      },
+      {
+        "section": "distributions",
+        "type": "histogram",
+        "title": "Most Other_Sales values are between 0 and 0.04",
+        "warnings": 0
+      },
+      {
+        "section": "relationships",
+        "type": "scatter",
+        "title": "Other_Sales and Global_Sales strongly rise together",
+        "warnings": 0
+      },
+      {
+        "section": "relationships",
+        "type": "corr_heatmap",
+        "title": "Other_Sales and Global_Sales are the most closely related pair (r = 0.81)",
+        "warnings": 0
+      }
+    ],
+    "recommend_top10": [
+      "line: Other_Sales rose 2322% from 1981 to 2016",
+      "line: EU_Sales rose 1265% from 1981 to 2016",
+      "scatter: Other_Sales and Global_Sales strongly rise together",
+      "corr_heatmap: Other_Sales and Global_Sales are the most closely related pair (r = 0.81)",
+      "scatter: NA_Sales and Global_Sales strongly rise together",
+      "area: Global_Sales rose 98% from 1981 to 2016",
+      "histogram: Most Other_Sales values are between 0 and 0.04",
+      "histogram: Most EU_Sales values are between 0 and 0.11",
+      "bar: PS3 has the highest total EU_Sales",
+      "bar: X360 has the highest total NA_Sales"
+    ],
+    "interactions_ok": {
+      "templates": 4,
+      "swaps": 6,
+      "aggs": 9,
+      "details": 5
+    }
+  }
+]

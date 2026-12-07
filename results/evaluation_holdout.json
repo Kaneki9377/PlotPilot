@@ -1,0 +1,174 @@
+{
+  "holdout/birdstrikes.csv": {
+    "metrics": {
+      "number_text": {
+        "injected": 638,
+        "repaired": 638,
+        "repair_rate": 1.0
+      },
+      "label": {
+        "injected": 1400,
+        "repaired": 1395,
+        "repair_rate": 0.996
+      },
+      "missing": {
+        "injected": 2000,
+        "recognized": 2000,
+        "recognized_rate": 1.0,
+        "filled": 1500,
+        "fill_rate": 0.75,
+        "fill_error_std_units": 0.027
+      },
+      "outlier": {
+        "injected": 52,
+        "flagged": 50,
+        "recall": 0.962,
+        "flags_in_same_columns": 89,
+        "precision": 0.562
+      },
+      "duplicate": {
+        "injected": 100,
+        "removed": 115,
+        "caught": 100,
+        "recall": 1.0,
+        "precision": 0.87
+      }
+    },
+    "summary": {
+      "rows_before": 10100,
+      "rows_after": 9985,
+      "fixes_applied": 32,
+      "cells_fixed": 4915,
+      "rows_removed": 115,
+      "cells_filled": 1500,
+      "flags": 12822,
+      "suggestions": 1
+    },
+    "time_series": {
+      "is_time_series": false,
+      "time_column": null,
+      "group_column": null,
+      "frequency": null,
+      "median_step_days": null,
+      "business_days_only": false,
+      "reason": "time values repeat (records such as transactions, not a series)"
+    },
+    "fill_comparison": {
+      "auto": {
+        "filled": 1500,
+        "of": 2000,
+        "mean_error_std_units": 0.027
+      },
+      "median": {
+        "filled": 1500,
+        "of": 2000,
+        "mean_error_std_units": 0.027
+      },
+      "mean": {
+        "filled": 1500,
+        "of": 2000,
+        "mean_error_std_units": 0.06
+      },
+      "group_median": {
+        "filled": 1500,
+        "of": 2000,
+        "mean_error_std_units": 0.027
+      },
+      "knn": {
+        "filled": 1500,
+        "of": 2000,
+        "mean_error_std_units": 0.063
+      }
+    },
+    "rows": 10000,
+    "columns": 14,
+    "seconds": 21.5
+  },
+  "holdout/mpg.csv": {
+    "metrics": {
+      "number_text": {
+        "injected": 56,
+        "repaired": 56,
+        "repair_rate": 1.0
+      },
+      "missing": {
+        "injected": 140,
+        "recognized": 140,
+        "recognized_rate": 1.0,
+        "filled": 140,
+        "fill_rate": 1.0,
+        "fill_error_std_units": 0.286
+      },
+      "outlier": {
+        "injected": 14,
+        "flagged": 11,
+        "recall": 0.786,
+        "flags_in_same_columns": 12,
+        "precision": 0.917
+      },
+      "negative": {
+        "injected": 1,
+        "flagged": 1,
+        "recall": 1.0,
+        "flags_in_same_columns": 1,
+        "precision": 1.0
+      },
+      "duplicate": {
+        "injected": 4,
+        "removed": 4,
+        "caught": 4,
+        "recall": 1.0,
+        "precision": 1.0
+      }
+    },
+    "summary": {
+      "rows_before": 402,
+      "rows_after": 398,
+      "fixes_applied": 22,
+      "cells_fixed": 286,
+      "rows_removed": 4,
+      "cells_filled": 146,
+      "flags": 13,
+      "suggestions": 0
+    },
+    "time_series": {
+      "is_time_series": false,
+      "time_column": null,
+      "group_column": null,
+      "frequency": null,
+      "median_step_days": null,
+      "business_days_only": false,
+      "reason": "no time column with numeric measures"
+    },
+    "fill_comparison": {
+      "auto": {
+        "filled": 140,
+        "of": 140,
+        "mean_error_std_units": 0.286
+      },
+      "median": {
+        "filled": 140,
+        "of": 140,
+        "mean_error_std_units": 0.288
+      },
+      "mean": {
+        "filled": 140,
+        "of": 140,
+        "mean_error_std_units": 0.354
+      },
+      "group_median": {
+        "filled": 140,
+        "of": 140,
+        "mean_error_std_units": 0.286
+      },
+      "knn": {
+        "filled": 140,
+        "of": 140,
+        "mean_error_std_units": 0.195
+      }
+    },
+    "rows": 398,
+    "columns": 9,
+    "seconds": 1.4
+  }
+}

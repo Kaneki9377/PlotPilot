@@ -1,0 +1,110 @@
+{
+  "holdout/birdstrikes.csv": {
+    "original": {
+      "candidates": 74,
+      "candidates_misleading": 0,
+      "candidates_lowered": 16,
+      "top8_with": {
+        "charts": 8,
+        "misleading": 0,
+        "with_note": 1
+      },
+      "top8_without": {
+        "charts": 8,
+        "misleading": 0,
+        "with_note": 1
+      },
+      "dashboard_with": {
+        "charts": 7,
+        "misleading": 0,
+        "with_note": 0
+      },
+      "dashboard_without": {
+        "charts": 7,
+        "misleading": 0,
+        "with_note": 1
+      },
+      "seconds": 0.82
+    },
+    "corrupted": {
+      "candidates": 74,
+      "candidates_misleading": 0,
+      "candidates_lowered": 65,
+      "top8_with": {
+        "charts": 8,
+        "misleading": 0,
+        "with_note": 8
+      },
+      "top8_without": {
+        "charts": 8,
+        "misleading": 0,
+        "with_note": 8
+      },
+      "dashboard_with": {
+        "charts": 7,
+        "misleading": 0,
+        "with_note": 7
+      },
+      "dashboard_without": {
+        "charts": 7,
+        "misleading": 0,
+        "with_note": 7
+      },
+      "seconds": 1.07
+    }
+  },
+  "holdout/mpg.csv": {
+    "original": {
+      "candidates": 24,
+      "candidates_misleading": 0,
+      "candidates_lowered": 5,
+      "top8_with": {
+        "charts": 8,
+        "misleading": 0,
+        "with_note": 0
+      },
+      "top8_without": {
+        "charts": 8,
+        "misleading": 0,
+        "with_note": 0
+      },
+      "dashboard_with": {
+        "charts": 6,
+        "misleading": 0,
+        "with_note": 0
+      },
+      "dashboard_without": {
+        "charts": 6,
+        "misleading": 0,
+        "with_note": 0
+      },
+      "seconds": 0.12
+    },
+    "corrupted": {
+      "candidates": 24,
+      "candidates_misleading": 0,
+      "candidates_lowered": 22,
+      "top8_with": {
+        "charts": 8,
+        "misleading": 0,
+        "with_note": 7
+      },
+      "top8_without": {
+        "charts": 8,
+        "misleading": 0,
+        "with_note": 7
+      },
+      "dashboard_with": {
+        "charts": 6,
+        "misleading": 0,
+        "with_note": 6
+      },
+      "dashboard_without": {
+        "charts": 6,
+        "misleading": 0,
+        "with_note": 6
+      },
+      "seconds": 0.15
+    }
+  }
+}

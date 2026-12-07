@@ -1,0 +1,5 @@
+superstore_10000.csv upload 0.7 s, dashboard 2.2 s, status 200 7 charts wasm memory 136 MB
+superstore_100000.csv upload 2.8 s, dashboard 10.1 s, status 200 7 charts wasm memory 235 MB
+superstore_250000.csv upload 5.8 s, dashboard 21.5 s, status 200 7 charts wasm memory 363 MB
+superstore_500000.csv upload 11.1 s, dashboard 42.3 s, status 200 7 charts wasm memory 482 MB
+superstore_1000000.csv upload 22.0 s, dashboard 81.5 s, status 200 7 charts wasm memory 939 MB

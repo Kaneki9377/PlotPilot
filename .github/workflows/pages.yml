@@ -1,0 +1,78 @@
+# Builds the browser version of PlotPilot and publishes it with GitHub Pages.
+# The browser version runs the same Python back end inside the page with Pyodide (Python compiled to
+# WebAssembly), so it needs no server: uploaded files never leave the visitor's computer.
+# Runs on every push to main, or by hand from the Actions tab ("Run workflow").
+name: Publish to GitHub Pages
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+env:
+  PYODIDE_VERSION: "314.0.8"   # Python 3.14; the version the browser build was tested with
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.13"
+      - name: Run the back-end tests
+        working-directory: backend
+        run: |
+          pip install -r requirements.txt
+          python -m pytest -q
+
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: frontend/package-lock.json
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.13"
+      - name: Build the frontend for the browser version
+        working-directory: frontend
+        env:
+          VITE_BROWSER: "1"
+        run: |
+          npm ci --no-audit --no-fund
+          npm run build
+      - name: Download Pyodide
+        run: |
+          curl -sSL -o /tmp/pyodide.tar.bz2 \
+            "https://github.com/pyodide/pyodide/releases/download/${PYODIDE_VERSION}/pyodide-${PYODIDE_VERSION}.tar.bz2"
+          tar -xjf /tmp/pyodide.tar.bz2 -C /tmp
+      - name: Add the Python back end
+        working-directory: backend
+        run: python scripts/build_browser.py --pyodide /tmp/pyodide --dist ../frontend/dist
+      - uses: actions/configure-pages@v6
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: frontend/dist
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v5

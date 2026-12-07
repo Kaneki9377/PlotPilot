@@ -1,0 +1,13 @@
+{
+ "10000": 2.9,
+ "10000_memory_mb": 136,
+ "100000": 12.9,
+ "100000_memory_mb": 235,
+ "250000": 27.3,
+ "250000_memory_mb": 363,
+ "500000": 53.4,
+ "500000_memory_mb": 482,
+ "1000000": 103.5,
+ "1000000_memory_mb": 939,
+ "note": "Pyodide 314.0.8 in Node.js 22 (V8, the JavaScript engine of Chrome) on the 2-core test machine; upload plus Dashboard mode through the same API calls as the page"
+}

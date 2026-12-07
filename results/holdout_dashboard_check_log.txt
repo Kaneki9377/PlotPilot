@@ -1,0 +1,2 @@
+birdstrikes.csv: 10000 rows, time, 7 charts, 1.09 s, 0 problems
+mpg.csv: 398 rows, category, 6 charts, 0.22 s, 0 problems

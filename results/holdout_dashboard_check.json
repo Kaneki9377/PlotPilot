@@ -1,0 +1,197 @@
+[
+  {
+    "file": "birdstrikes.csv",
+    "problems": [],
+    "upload_s": 0.39,
+    "rows": 10000,
+    "cols": 14,
+    "types": {
+      "Airport Name": "categorical",
+      "Aircraft Make Model": "text",
+      "Effect Amount of damage": "categorical",
+      "Flight Date": "datetime",
+      "Aircraft Airline Operator": "categorical",
+      "Origin State": "region",
+      "Phase of flight": "categorical",
+      "Wildlife Size": "categorical",
+      "Wildlife Species": "categorical",
+      "Time of day": "categorical",
+      "Cost Other": "numeric",
+      "Cost Repair": "numeric",
+      "Cost Total $": "numeric",
+      "Speed IAS in knots": "numeric"
+    },
+    "time_series": {
+      "is_time_series": false,
+      "time_column": null,
+      "group_column": null,
+      "frequency": null,
+      "median_step_days": null,
+      "business_days_only": false,
+      "reason": "time values repeat (records such as transactions, not a series)"
+    },
+    "dashboard_s": 1.09,
+    "template": "time",
+    "candidates": 74,
+    "kpis": [
+      "Total Cost Total $: 40.5M",
+      "Total Cost Repair: 36.3M",
+      "Total Cost Other: 4.24M",
+      "Highest Wildlife Size by total Cost Total $: Large",
+      "Fixes made during cleaning: 11,808"
+    ],
+    "charts": [
+      {
+        "section": "trends",
+        "type": "line",
+        "title": "Cost Total $ rose 294% from 1990 to 2001",
+        "warnings": 0
+      },
+      {
+        "section": "trends",
+        "type": "line",
+        "title": "Cost Repair rose 315% from 1990 to 2001",
+        "warnings": 0
+      },
+      {
+        "section": "comparisons",
+        "type": "bar",
+        "title": "Large has the highest total Cost Other",
+        "warnings": 0
+      },
+      {
+        "section": "comparisons",
+        "type": "bar",
+        "title": "Large has the highest total Cost Repair",
+        "warnings": 0
+      },
+      {
+        "section": "distributions",
+        "type": "histogram",
+        "title": "98% of Cost Total $ values are 0",
+        "warnings": 0
+      },
+      {
+        "section": "relationships",
+        "type": "scatter",
+        "title": "Cost Repair and Cost Total $ strongly rise together",
+        "warnings": 0
+      },
+      {
+        "section": "locations",
+        "type": "choropleth",
+        "title": "Illinois has the highest total Cost Other",
+        "warnings": 0
+      }
+    ],
+    "recommend_top10": [
+      "scatter: Cost Repair and Cost Total $ strongly rise together",
+      "line: Cost Total $ rose 294% from 1990 to 2001",
+      "line: Cost Repair rose 315% from 1990 to 2001",
+      "scatter: Cost Other and Cost Total $ clearly rise together",
+      "bar: Large has the highest total Cost Other",
+      "histogram: 98% of Cost Repair values are 0",
+      "histogram: 99% of Cost Other values are 0",
+      "bar: Descent has the highest average Speed IAS in knots",
+      "corr_heatmap: Cost Repair and Cost Total $ are the most closely related pair (r = 0.92)",
+      "multiline: Speed IAS in knots stayed about the same from 1990 to 2002"
+    ],
+    "interactions_ok": {
+      "templates": 4,
+      "swaps": 10,
+      "aggs": 14,
+      "details": 6
+    }
+  },
+  {
+    "file": "mpg.csv",
+    "problems": [],
+    "upload_s": 0.04,
+    "rows": 398,
+    "cols": 9,
+    "types": {
+      "mpg": "numeric",
+      "cylinders": "numeric",
+      "displacement": "numeric",
+      "horsepower": "numeric",
+      "weight": "numeric",
+      "acceleration": "numeric",
+      "model_year": "numeric",
+      "origin": "categorical",
+      "name": "text"
+    },
+    "time_series": {
+      "is_time_series": false,
+      "time_column": null,
+      "group_column": null,
+      "frequency": null,
+      "median_step_days": null,
+      "business_days_only": false,
+      "reason": "no time column with numeric measures"
+    },
+    "dashboard_s": 0.22,
+    "template": "category",
+    "candidates": 24,
+    "kpis": [
+      "Average displacement: 193",
+      "Average horsepower: 104",
+      "Average mpg: 23.5",
+      "Highest origin by average displacement: usa",
+      "Fixes made during cleaning: 6"
+    ],
+    "charts": [
+      {
+        "section": "comparisons",
+        "type": "bar",
+        "title": "usa has the highest average displacement",
+        "warnings": 0
+      },
+      {
+        "section": "comparisons",
+        "type": "bar",
+        "title": "usa has the highest average cylinders",
+        "warnings": 0
+      },
+      {
+        "section": "distributions",
+        "type": "histogram",
+        "title": "Most horsepower values are between 76 and 125",
+        "warnings": 0
+      },
+      {
+        "section": "relationships",
+        "type": "scatter",
+        "title": "displacement and weight strongly rise together",
+        "warnings": 0
+      },
+      {
+        "section": "relationships",
+        "type": "scatter",
+        "title": "cylinders and displacement strongly rise together",
+        "warnings": 0
+      },
+      {
+        "section": "relationships",
+        "type": "corr_heatmap",
+        "title": "displacement and weight are the most closely related pair (r = 0.95)",
+        "warnings": 0
+      }
+    ],
+    "recommend_top10": [
+      "scatter: displacement and weight strongly rise together",
+      "scatter: cylinders and displacement strongly rise together",
+      "corr_heatmap: displacement and weight are the most closely related pair (r = 0.95)",
+      "bar: usa has the highest average displacement",
+      "bar: usa has the highest average cylinders",
+      "histogram: Most horsepower values are between 76 and 125",
+      "histogram: Most mpg values are between 17.5 and 29",
+      "donut: usa makes up 63% of rows"
+    ],
+    "interactions_ok": {
+      "templates": 4,
+      "swaps": 5,
+      "aggs": 6,
+      "details": 5
+    }
+  }
+]

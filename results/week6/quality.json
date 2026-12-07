@@ -1,0 +1,218 @@
+{
+  "epa.csv": {
+    "original": {
+      "candidates": 8,
+      "candidates_misleading": 0,
+      "candidates_lowered": 4,
+      "top8_with": {
+        "charts": 5,
+        "misleading": 0,
+        "with_note": 0
+      },
+      "top8_without": {
+        "charts": 5,
+        "misleading": 0,
+        "with_note": 0
+      },
+      "dashboard_with": {
+        "charts": 5,
+        "misleading": 0,
+        "with_note": 0
+      },
+      "dashboard_without": {
+        "charts": 5,
+        "misleading": 0,
+        "with_note": 0
+      },
+      "seconds": 0.18
+    },
+    "corrupted": {
+      "candidates": 8,
+      "candidates_misleading": 0,
+      "candidates_lowered": 7,
+      "top8_with": {
+        "charts": 5,
+        "misleading": 0,
+        "with_note": 5
+      },
+      "top8_without": {
+        "charts": 5,
+        "misleading": 0,
+        "with_note": 5
+      },
+      "dashboard_with": {
+        "charts": 5,
+        "misleading": 0,
+        "with_note": 5
+      },
+      "dashboard_without": {
+        "charts": 5,
+        "misleading": 0,
+        "with_note": 5
+      },
+      "seconds": 0.78
+    }
+  },
+  "superstore.csv": {
+    "original": {
+      "candidates": 87,
+      "candidates_misleading": 0,
+      "candidates_lowered": 18,
+      "top8_with": {
+        "charts": 8,
+        "misleading": 0,
+        "with_note": 0
+      },
+      "top8_without": {
+        "charts": 8,
+        "misleading": 0,
+        "with_note": 0
+      },
+      "dashboard_with": {
+        "charts": 7,
+        "misleading": 0,
+        "with_note": 0
+      },
+      "dashboard_without": {
+        "charts": 7,
+        "misleading": 0,
+        "with_note": 0
+      },
+      "seconds": 1.41
+    },
+    "corrupted": {
+      "candidates": 78,
+      "candidates_misleading": 6,
+      "candidates_lowered": 62,
+      "top8_with": {
+        "charts": 8,
+        "misleading": 0,
+        "with_note": 8
+      },
+      "top8_without": {
+        "charts": 8,
+        "misleading": 0,
+        "with_note": 8
+      },
+      "dashboard_with": {
+        "charts": 7,
+        "misleading": 0,
+        "with_note": 7
+      },
+      "dashboard_without": {
+        "charts": 7,
+        "misleading": 0,
+        "with_note": 7
+      },
+      "seconds": 1.84
+    }
+  },
+  "who.csv": {
+    "original": {
+      "candidates": 56,
+      "candidates_misleading": 2,
+      "candidates_lowered": 54,
+      "top8_with": {
+        "charts": 8,
+        "misleading": 0,
+        "with_note": 3
+      },
+      "top8_without": {
+        "charts": 8,
+        "misleading": 0,
+        "with_note": 3
+      },
+      "dashboard_with": {
+        "charts": 7,
+        "misleading": 0,
+        "with_note": 3
+      },
+      "dashboard_without": {
+        "charts": 7,
+        "misleading": 0,
+        "with_note": 3
+      },
+      "seconds": 5.86
+    },
+    "corrupted": {
+      "candidates": 56,
+      "candidates_misleading": 5,
+      "candidates_lowered": 54,
+      "top8_with": {
+        "charts": 8,
+        "misleading": 0,
+        "with_note": 7
+      },
+      "top8_without": {
+        "charts": 8,
+        "misleading": 0,
+        "with_note": 7
+      },
+      "dashboard_with": {
+        "charts": 7,
+        "misleading": 0,
+        "with_note": 6
+      },
+      "dashboard_without": {
+        "charts": 7,
+        "misleading": 0,
+        "with_note": 6
+      },
+      "seconds": 6.45
+    }
+  },
+  "adult.csv": {
+    "original": {
+      "candidates": 80,
+      "candidates_misleading": 0,
+      "candidates_lowered": 16,
+      "top8_with": {
+        "charts": 8,
+        "misleading": 0,
+        "with_note": 1
+      },
+      "top8_without": {
+        "charts": 8,
+        "misleading": 0,
+        "with_note": 1
+      },
+      "dashboard_with": {
+        "charts": 6,
+        "misleading": 0,
+        "with_note": 1
+      },
+      "dashboard_without": {
+        "charts": 6,
+        "misleading": 0,
+        "with_note": 1
+      },
+      "seconds": 3.66
+    },
+    "corrupted": {
+      "candidates": 80,
+      "candidates_misleading": 1,
+      "candidates_lowered": 58,
+      "top8_with": {
+        "charts": 8,
+        "misleading": 0,
+        "with_note": 4
+      },
+      "top8_without": {
+        "charts": 8,
+        "misleading": 0,
+        "with_note": 4
+      },
+      "dashboard_with": {
+        "charts": 6,
+        "misleading": 0,
+        "with_note": 4
+      },
+      "dashboard_without": {
+        "charts": 6,
+        "misleading": 0,
+        "with_note": 4
+      },
+      "seconds": 4.58
+    }
+  }
+}

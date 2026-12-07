@@ -1,0 +1,38 @@
+
+== epa.csv (71 rows, 3.0s, time series: True)
+  number_text  {'injected': 4, 'repaired': 4, 'repair_rate': 1.0}
+  date_format  {'injected': 2, 'repaired': 2, 'repair_rate': 1.0}
+  label        {'injected': 5, 'repaired': 5, 'repair_rate': 1.0}
+  missing      {'injected': 16, 'recognized': 16, 'recognized_rate': 1.0, 'filled': 16, 'fill_rate': 1.0, 'fill_error_std_units': 0.31}
+  outlier      {'injected': 2, 'flagged': 2, 'recall': 1.0, 'flags_in_same_columns': 2, 'precision': 1.0}
+  duplicate    {'injected': 1, 'removed': 1, 'caught': 1, 'recall': 1.0, 'precision': 1.0}
+  fill methods: {'auto': {'filled': 16, 'of': 16, 'mean_error_std_units': 0.31}, 'median': {'filled': 16, 'of': 16, 'mean_error_std_units': 0.047}, 'mean': {'filled': 16, 'of': 16, 'mean_error_std_units': 0.183}, 'group_median': {'filled': 16, 'of': 16, 'mean_error_std_units': 0.047}, 'knn': {'filled': 16, 'of': 16, 'mean_error_std_units': 0.174}, 'interpolate': {'filled': 16, 'of': 16, 'mean_error_std_units': 0.316}, 'ffill': {'filled': 16, 'of': 16, 'mean_error_std_units': 0.067}}
+
+== superstore.csv (9994 rows, 31.6s, time series: False)
+  number_text  {'injected': 600, 'repaired': 600, 'repair_rate': 1.0}
+  date_format  {'injected': 600, 'repaired': 600, 'repair_rate': 1.0}
+  label        {'injected': 1400, 'repaired': 1400, 'repair_rate': 1.0}
+  missing      {'injected': 2000, 'recognized': 2000, 'recognized_rate': 1.0, 'filled': 2000, 'fill_rate': 1.0, 'fill_error_std_units': 0.278}
+  outlier      {'injected': 200, 'flagged': 200, 'recall': 1.0, 'flags_in_same_columns': 463, 'precision': 0.432}
+  negative     {'injected': 90, 'flagged': 90, 'recall': 1.0, 'flags_in_same_columns': 140, 'precision': 0.643}
+  duplicate    {'injected': 100, 'removed': 100, 'caught': 100, 'recall': 1.0, 'precision': 1.0}
+  fill methods: {'auto': {'filled': 2000, 'of': 2000, 'mean_error_std_units': 0.278}, 'median': {'filled': 2000, 'of': 2000, 'mean_error_std_units': 0.302}, 'mean': {'filled': 2000, 'of': 2000, 'mean_error_std_units': 0.34}, 'group_median': {'filled': 2000, 'of': 2000, 'mean_error_std_units': 0.278}, 'knn': {'filled': 2000, 'of': 2000, 'mean_error_std_units': 0.318}}
+
+== who.csv (2938 rows, 92.2s, time series: True)
+  number_text  {'injected': 1062, 'repaired': 1062, 'repair_rate': 1.0}
+  missing      {'injected': 2793, 'recognized': 2793, 'recognized_rate': 1.0, 'filled': 2785, 'fill_rate': 0.997, 'fill_error_std_units': 0.152}
+  outlier      {'injected': 285, 'flagged': 257, 'recall': 0.902, 'flags_in_same_columns': 926, 'precision': 0.278}
+  negative     {'injected': 45, 'flagged': 45, 'recall': 1.0, 'flags_in_same_columns': 48, 'precision': 0.938}
+  duplicate    {'injected': 29, 'removed': 29, 'caught': 29, 'recall': 1.0, 'precision': 1.0}
+  fill methods: {'auto': {'filled': 2785, 'of': 2793, 'mean_error_std_units': 0.152}, 'median': {'filled': 2793, 'of': 2793, 'mean_error_std_units': 0.328}, 'mean': {'filled': 2793, 'of': 2793, 'mean_error_std_units': 0.382}, 'group_median': {'filled': 2793, 'of': 2793, 'mean_error_std_units': 0.317}, 'knn': {'filled': 2793, 'of': 2793, 'mean_error_std_units': 0.231}, 'interpolate': {'filled': 2785, 'of': 2793, 'mean_error_std_units': 0.144}, 'ffill': {'filled': 2785, 'of': 2793, 'mean_error_std_units': 0.143}}
+
+== adult.csv (48842 rows, 270.4s, time series: False)
+  number_text  {'injected': 5862, 'repaired': 5858, 'repair_rate': 0.999}
+  label        {'injected': 8793, 'repaired': 8792, 'repair_rate': 1.0}
+  missing      {'injected': 14652, 'recognized': 14636, 'recognized_rate': 0.999, 'filled': 14636, 'fill_rate': 0.999, 'fill_error_std_units': 0.196}
+  outlier      {'injected': 1464, 'flagged': 1064, 'recall': 0.727, 'flags_in_same_columns': 2180, 'precision': 0.488}
+  negative     {'injected': 147, 'flagged': 147, 'recall': 1.0, 'flags_in_same_columns': 147, 'precision': 1.0}
+  duplicate    {'injected': 488, 'removed': 528, 'caught': 488, 'recall': 1.0, 'precision': 0.924}
+  fill methods: {'auto': {'filled': 14636, 'of': 14652, 'mean_error_std_units': 0.196}, 'median': {'filled': 14636, 'of': 14652, 'mean_error_std_units': 0.241}, 'mean': {'filled': 14636, 'of': 14652, 'mean_error_std_units': 0.287}, 'group_median': {'filled': 14636, 'of': 14652, 'mean_error_std_units': 0.196}, 'knn': {'filled': 14636, 'of': 14652, 'mean_error_std_units': 0.344}}
+
+Saved ../results/evaluation.json

@@ -1,0 +1,18 @@
+
+== holdout/birdstrikes.csv (10000 rows, 21.5s, time series: False)
+  number_text  {'injected': 638, 'repaired': 638, 'repair_rate': 1.0}
+  label        {'injected': 1400, 'repaired': 1395, 'repair_rate': 0.996}
+  missing      {'injected': 2000, 'recognized': 2000, 'recognized_rate': 1.0, 'filled': 1500, 'fill_rate': 0.75, 'fill_error_std_units': 0.027}
+  outlier      {'injected': 52, 'flagged': 50, 'recall': 0.962, 'flags_in_same_columns': 89, 'precision': 0.562}
+  duplicate    {'injected': 100, 'removed': 115, 'caught': 100, 'recall': 1.0, 'precision': 0.87}
+  fill methods: {'auto': {'filled': 1500, 'of': 2000, 'mean_error_std_units': 0.027}, 'median': {'filled': 1500, 'of': 2000, 'mean_error_std_units': 0.027}, 'mean': {'filled': 1500, 'of': 2000, 'mean_error_std_units': 0.06}, 'group_median': {'filled': 1500, 'of': 2000, 'mean_error_std_units': 0.027}, 'knn': {'filled': 1500, 'of': 2000, 'mean_error_std_units': 0.063}}
+
+== holdout/mpg.csv (398 rows, 1.4s, time series: False)
+  number_text  {'injected': 56, 'repaired': 56, 'repair_rate': 1.0}
+  missing      {'injected': 140, 'recognized': 140, 'recognized_rate': 1.0, 'filled': 140, 'fill_rate': 1.0, 'fill_error_std_units': 0.286}
+  outlier      {'injected': 14, 'flagged': 11, 'recall': 0.786, 'flags_in_same_columns': 12, 'precision': 0.917}
+  negative     {'injected': 1, 'flagged': 1, 'recall': 1.0, 'flags_in_same_columns': 1, 'precision': 1.0}
+  duplicate    {'injected': 4, 'removed': 4, 'caught': 4, 'recall': 1.0, 'precision': 1.0}
+  fill methods: {'auto': {'filled': 140, 'of': 140, 'mean_error_std_units': 0.286}, 'median': {'filled': 140, 'of': 140, 'mean_error_std_units': 0.288}, 'mean': {'filled': 140, 'of': 140, 'mean_error_std_units': 0.354}, 'group_median': {'filled': 140, 'of': 140, 'mean_error_std_units': 0.286}, 'knn': {'filled': 140, 'of': 140, 'mean_error_std_units': 0.195}}
+
+Saved ../results/evaluation_holdout.json

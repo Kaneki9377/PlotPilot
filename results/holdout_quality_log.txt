@@ -1,0 +1,4 @@
+holdout/birdstrikes.csv original: 0 of 74 candidates misleading; top 8 misleading with/without adjustment 0/0; dashboard 0/0; dashboard charts with a note 0 of 7
+holdout/birdstrikes.csv corrupted: 0 of 74 candidates misleading; top 8 misleading with/without adjustment 0/0; dashboard 0/0; dashboard charts with a note 7 of 7
+holdout/mpg.csv original: 0 of 24 candidates misleading; top 8 misleading with/without adjustment 0/0; dashboard 0/0; dashboard charts with a note 0 of 6
+holdout/mpg.csv corrupted: 0 of 24 candidates misleading; top 8 misleading with/without adjustment 0/0; dashboard 0/0; dashboard charts with a note 6 of 6

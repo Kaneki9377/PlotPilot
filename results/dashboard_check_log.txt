@@ -1,0 +1,11 @@
+adult.csv: 48842 rows, category, 6 charts, 3.32 s, 0 problems
+epa.csv: 71 rows, overview, 5 charts, 0.24 s, 0 problems
+superstore.csv: 9994 rows, time, 7 charts, 1.46 s, 0 problems
+who.csv: 2938 rows, time, 7 charts, 4.64 s, 0 problems
+car_crashes.csv: 51 rows, geo, 6 charts, 0.1 s, 0 problems
+diamonds.csv: 53940 rows, category, 6 charts, 1.91 s, 0 problems
+penguins.csv: 344 rows, category, 6 charts, 0.2 s, 0 problems
+seattle-weather.csv: 1461 rows, time, 6 charts, 0.33 s, 0 problems
+stocks.csv: 560 rows, time, 4 charts, 0.14 s, 0 problems
+taxis.csv: 6433 rows, time, 6 charts, 0.96 s, 0 problems
+us-cities-top-1k.csv: 1000 rows, geo, 4 charts, 0.13 s, 0 problems

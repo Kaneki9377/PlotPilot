@@ -1,0 +1,8 @@
+epa.csv original: 0 of 8 candidates misleading; top 8 misleading with/without adjustment 0/0; dashboard 0/0; dashboard charts with a note 0 of 5
+epa.csv corrupted: 0 of 8 candidates misleading; top 8 misleading with/without adjustment 0/0; dashboard 0/0; dashboard charts with a note 5 of 5
+superstore.csv original: 0 of 85 candidates misleading; top 8 misleading with/without adjustment 0/0; dashboard 0/0; dashboard charts with a note 0 of 7
+superstore.csv corrupted: 1 of 76 candidates misleading; top 8 misleading with/without adjustment 0/0; dashboard 0/0; dashboard charts with a note 7 of 7
+who.csv original: 0 of 56 candidates misleading; top 8 misleading with/without adjustment 0/0; dashboard 0/0; dashboard charts with a note 3 of 7
+who.csv corrupted: 9 of 56 candidates misleading; top 8 misleading with/without adjustment 0/1; dashboard 0/0; dashboard charts with a note 6 of 7
+adult.csv original: 0 of 80 candidates misleading; top 8 misleading with/without adjustment 0/0; dashboard 0/0; dashboard charts with a note 1 of 6
+adult.csv corrupted: 1 of 80 candidates misleading; top 8 misleading with/without adjustment 0/0; dashboard 0/0; dashboard charts with a note 4 of 6

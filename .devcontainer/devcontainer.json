@@ -1,0 +1,22 @@
+// GitHub Codespaces: the full server version of PlotPilot (Python server + React app) in the browser,
+// for files too large for the in-browser version or to show the Google Drive option.
+// Open the repository on github.com, then Code > Codespaces > Create codespace on main.
+// When it is ready, PlotPilot opens on the forwarded port 8000.
+{
+  "name": "PlotPilot",
+  "image": "mcr.microsoft.com/devcontainers/python:3.13",
+  "features": {
+    "ghcr.io/devcontainers/features/node:1": { "version": "22" }
+  },
+  "hostRequirements": { "cpus": 2, "memory": "8gb" },
+  "postCreateCommand": "pip install -r backend/requirements.txt && cd frontend && npm ci --no-audit --no-fund && npm run build",
+  "postAttachCommand": "cd backend && uvicorn plotpilot.main:app --host 0.0.0.0 --port 8000",
+  "forwardPorts": [8000],
+  "portsAttributes": {
+    "8000": { "label": "PlotPilot", "onAutoForward": "openBrowser" }
+  },
+  "customizations": {
+    "codespaces": { "openFiles": ["README.md"] },
+    "vscode": { "extensions": ["ms-python.python"] }
+  }
+}

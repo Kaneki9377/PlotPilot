@@ -1,0 +1,3 @@
+hotel_bookings.csv: 119390 rows, time, 7 charts, 12.64 s, 0 problems
+telco.csv: 7043 rows, category, 6 charts, 1.7 s, 0 problems
+vgsales.csv: 16598 rows, time, 6 charts, 0.87 s, 0 problems
