@@ -2,7 +2,14 @@
 
 PlotPilot was evaluated on four development datasets, ten more public datasets used to find and fix problems, and
 two held-out datasets that were not looked at until the rules were final. `datasets/README.md` describes the
-files, `evaluation/README.md` lists the commands, and the logs and JSON files are in `results/`.
+files, and the logs and JSON files are in `results/`. All results come from automated checks, run from `backend/`:
+
+```bash
+python scripts/evaluate_cleaning.py --data ../datasets --out ../results        # cleaning accuracy
+python scripts/evaluate_quality.py --out ../results/quality.json               # quality-aware adjustment
+python scripts/dashboard_check.py ../datasets/*.csv ../datasets/extra/*.csv    # end-to-end dashboard check
+python scripts/scale_test.py --out ../results/scale_test.json                  # speed up to 1,000,000 rows
+```
 
 ## Cleaning accuracy on injected errors (development datasets)
 
@@ -75,5 +82,3 @@ backend\.venv\Scripts\python backend\scripts\scale_test.py --files datasets\big\
 - Numeric codes whose names do not look like codes, such as the travel-agent number `agent` in hotel bookings,
   are read as measures.
 - On badly damaged files almost every chart carries a data note.
-- Type detection against hand labels, the chart-selection hit rate, dashboard ratings and usability need human
-  raters and have not been measured yet. The kit for them is in `evaluation/`.

@@ -15,7 +15,7 @@ It has three modes: **Dashboard** (default) cleans and analyzes the data and bui
 | How it runs on GitHub Pages without a server | `backend/plotpilot/browser.py`, `frontend/public/pyworker.js`, `.github/workflows/pages.yml`, `DEPLOY.md` |
 | Tests (137) | `backend/tests/` |
 | How well it works, and how that was measured | `docs/evaluation.md`; `backend/scripts/` (evaluation scripts) and `results/` (their output) |
-| Data and the human-evaluation kit | `datasets/`, `evaluation/` |
+| Test datasets | `datasets/` |
 
 **Two ways to use it**
 
@@ -46,11 +46,7 @@ backend/
     evaluate_cleaning.py   score the cleaning on all test datasets
     dashboard_check.py     run Dashboard mode through the API on any files and exercise every interaction
     scale_test.py          time each stage on copies of Superstore from 10,000 to 1,000,000 rows
-    make_evaluation_kit.py build the labeling sheet and chart lists in evaluation/
-    evaluate_types.py      type detection accuracy against hand labels
-    evaluate_charts.py     chart-selection hit rate from the raters' picks
     evaluate_quality.py    misleading charts with and without the quality-aware adjustment
-    summarize_ratings.py   dashboard ratings and SUS scores
     build_browser.py       adds Pyodide and the Python code to a static build (GitHub Pages)
   requirements-browser.txt pure-Python libraries added to the browser version
   tests/            pytest suite (137 tests)
@@ -62,7 +58,6 @@ frontend/           React + Vite single-page app; charts drawn with Plotly.js
   src/components/   Dashboard, Recommend, ChartCard, DetailsPanel, KpiCards, Presentation, ...
   public/topojson/  map outlines (from sane-topojson, MIT) so maps work without the Plotly CDN
 datasets/           the four test datasets, extra/ (seven more) and holdout/ (two kept for the evaluation)
-evaluation/         evaluation kit: labeling sheet, chart lists for raters, rating forms, usability study
 results/            evaluation output (evaluation.json, scale_test.json, quality.json, dashboard_check.json)
 .github/workflows/pages.yml   builds the browser version and publishes it to GitHub Pages on every push
 .devcontainer/      GitHub Codespaces set-up for the full server version

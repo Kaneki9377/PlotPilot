@@ -41,7 +41,7 @@ Used to find problems, so they count as development data. Keep them in sub-folde
 ## holdout/ (evaluation only)
 
 Not used while developing or tuning PlotPilot; run once after the rules were final
-(results in `results/holdout_*.json` and `results/evaluation_holdout.json`). See `evaluation/README.md`.
+(results in `results/holdout_*.json` and `results/evaluation_holdout.json`). See `docs/evaluation.md`.
 
 | File | Rows × columns | Source |
 |---|---|---|

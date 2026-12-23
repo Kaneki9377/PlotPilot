@@ -210,7 +210,7 @@ export default function App() {
           </section>
         )}
       </main>
-      <footer className="foot">PlotPilot</footer>
+      <footer className="foot">PlotPilot · Ver 1.1</footer>
     </div>
   );
 }
