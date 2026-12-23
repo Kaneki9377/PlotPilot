@@ -22,7 +22,7 @@ ADULT_NAMES = ["age", "workclass", "fnlwgt", "education", "education-num", "mari
                "relationship", "race", "sex", "capital-gain", "capital-loss", "hours-per-week",
                "native-country", "income"]
 DATASETS = {"epa.csv": None, "superstore.csv": None, "who.csv": None, "adult.csv": ADULT_NAMES}
-HOLDOUT = {"holdout/birdstrikes.csv": None, "holdout/mpg.csv": None}   # run once, after the code is frozen
+HOLDOUT = {"holdout/birdstrikes.csv": None, "holdout/mpg.csv": None}   # run once, after the rules are final
 
 
 def main():

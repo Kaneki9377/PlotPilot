@@ -1,6 +1,6 @@
 # Wireframes
 
-Screenshots of the working build are in `docs/screenshots/`. All four screens below are built (Recommend and Dashboard since Weeks 5 and 6).
+Screenshots of the working build are in `docs/screenshots/`. All four screens below are built.
 
 ## 1. Load, review, choose mode (built)
 
@@ -42,7 +42,7 @@ Screenshots of the working build are in `docs/screenshots/`. All four screens be
 └──────────────────────────────────────────────────────────────────────┘
 ```
 
-## 3. Recommend mode (built in Week 5)
+## 3. Recommend mode (built)
 
 ```
 ┌──────────────────────────────────────────────────────────────────────┐
@@ -54,7 +54,7 @@ Screenshots of the working build are in `docs/screenshots/`. All four screens be
 └──────────────────────────────────────────────────────────────────────┘
 ```
 
-## 4. Dashboard mode (built in Week 6)
+## 4. Dashboard mode (built)
 
 ```
 ┌──────────────────────────────────────────────────────────────────────┐

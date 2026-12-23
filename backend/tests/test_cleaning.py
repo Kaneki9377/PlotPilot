@@ -252,7 +252,7 @@ def test_rare_label_flagged():
 
 
 def test_rare_but_real_label_not_flagged():
-    # far from every common label: a real but rare value (a small country) is not called an error (Week 7)
+    # far from every common label: a real but rare value (a small country) is not called an error
     vals = ["Private"] * 300 + ["Self-emp"] * 200 + ["Gov"] * 100 + ["Zq-other"]
     r = clean(frame(workclass=vals), TODAY)
     assert 600 not in flagged(r, "outliers", "workclass")

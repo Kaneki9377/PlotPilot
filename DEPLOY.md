@@ -60,8 +60,8 @@ profiling (`plotpilot/parallel.py`); set `PLOTPILOT_PARALLEL=0` to compare with 
 
 ## Other hosts for the server version
 
-The first deployment used Render's free tier, which has 0.1 CPU and 512 MB of memory and sleeps after 15
-minutes; it could not process the one-million-row file, so its set-up files were removed in Week 7. Any host
+Very small free tiers are not enough for large files: Render's free tier (0.1 CPU, 512 MB of memory, sleeps after
+15 minutes) could not process the one-million-row file. Any host
 that runs Python can serve the server version: build the frontend, install `backend/requirements.txt` and run
 `uvicorn plotpilot.main:app --host 0.0.0.0 --port 8000` in `backend/`.
 

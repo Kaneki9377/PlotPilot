@@ -2,8 +2,8 @@
 
 Chart selection has three steps, used by both Recommend and Dashboard mode:
 
-1. Candidate generation matches the column roles found in analysis to the chart library
-   (proposal Table II). Identifier and free-text columns are only used for top-N tables.
+1. Candidate generation matches the column roles found in analysis to the chart library.
+   Identifier and free-text columns are only used for top-N tables.
 2. Scoring ranks the candidates: a readability prior for the chart type (position and length
    encodings first), plus the strength of the insight the chart shows. Readability rules are
    applied while generating: donuts only for five parts or fewer of a whole, top-N bars or a

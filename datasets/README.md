@@ -11,11 +11,11 @@ or the GitHub repository above and save it here as `superstore.csv` to run the e
 | `who.csv` | 2,938 × 22 | WHO Life Expectancy data, Kaggle (copy in the GitHub repository msa455/WHOLifeExpectancy) | yearly time series per country, 2,563 blank cells, column names with extra spaces |
 | `adult.csv` | 48,842 × 15 | UCI Census Income ("Adult") data (copy in the GitHub repository jbrownlee/Datasets) | no header row, 6,465 "?" placeholders, many categories, mostly-zero columns |
 
-The EPA file is a small single-site sample; a full-size EPA AirData file should be added for the Week 7 evaluation.
+The EPA file is a small single-site sample.
 
-## extra/ (Week 6 testing)
+## extra/ (more development data)
 
-Used in Week 6 to find and fix problems, so they count as development data.
+Used to find and fix problems, so they count as development data.
 
 | File | Rows × columns | Source | What it tests |
 |---|---|---|---|
@@ -27,9 +27,9 @@ Used in Week 6 to find and fix problems, so they count as development data.
 | `stocks.csv` | 560 × 3 | vega-datasets | one series per stock; one stock starts partway |
 | `us-cities-top-1k.csv` | 1,000 × 5 | plotly datasets (github.com/plotly/datasets) | coordinates, states, population |
 
-## Week 7 development data (Kaggle, not in the repository)
+## Kaggle development data (not in the repository)
 
-Used in Week 7 to find problems, so they count as development data. Keep them in sub-folders of `extra/`
+Used to find problems, so they count as development data. Keep them in sub-folders of `extra/`
 (ignored by git) and run `backend/scripts/dashboard_check.py` on them.
 
 | File | Rows × columns | Source | What it tests |
@@ -38,10 +38,10 @@ Used in Week 7 to find problems, so they count as development data. Keep them in
 | `WA_Fn-UseC_-Telco-Customer-Churn.csv` | 7,043 × 21 | Kaggle: blastchar/telco-customer-churn | yes/no and 0/1 coded columns, numbers stored as text |
 | `hotel_bookings.csv` | 119,390 × 32 | Kaggle: jessemostipak/hotel-booking-demand | year, week and day numbers of a date, numeric codes |
 
-## holdout/ (Week 7 evaluation only)
+## holdout/ (evaluation only)
 
-Not used while developing or tuning PlotPilot; run once after the code was frozen on December 5, 2026
-(results in `results/holdout_*.json` and `results/evaluation_holdout.json`). See `evaluation/README.md`.
+Not used while developing or tuning PlotPilot; run once after the rules were final
+(results in `results/holdout_*.json` and `results/evaluation_holdout.json`). See `docs/evaluation.md`.
 
 | File | Rows × columns | Source |
 |---|---|---|
@@ -51,5 +51,5 @@ Not used while developing or tuning PlotPilot; run once after the code was froze
 ## big/ (speed test, not in the repository)
 
 Larger copies of `superstore.csv` (10,000 to 1,000,000 rows, 11 columns, about 170 MB in all), made by
-`make_big_files.py` in this folder; the same files as Table II of Update #4. Time them with
+`make_big_files.py` in this folder. Time them with
 `backend/scripts/scale_test.py --files` (add `--compare-cores` to compare one core with all cores).

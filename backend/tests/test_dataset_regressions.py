@@ -1,4 +1,4 @@
-"""Week 6: fixes found by testing on new datasets, and the faster text handling."""
+"""Regressions found by testing on more datasets, chart-choice rules, and the faster text handling."""
 import numpy as np
 import pandas as pd
 import pytest
@@ -88,7 +88,7 @@ def test_fast_parsers_match_cell_by_cell_results(values):
     assert list(map_unique(pd.Series(["a", None, "a"]), str.upper)) == ["A", None, "A"]
 
 
-# Professor feedback (Week 6): bar charts instead of box plots and treemaps unless a box plot is needed
+# simple charts first: bar charts instead of box plots and treemaps unless a box plot is needed
 
 def _ctx(df):
     c = Context(clean(df, TODAY))
