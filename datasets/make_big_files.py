@@ -1,4 +1,4 @@
-r"""Make the larger Superstore copies used in the speed test (Table II of Update #4), for demos.
+r"""Make the larger Superstore copies used in the speed test and for demos.
 
 Run from the plotpilot folder (any folder works):
     backend\.venv\Scripts\python datasets\make_big_files.py                 (10k, 100k, 250k, 500k and 1M rows)

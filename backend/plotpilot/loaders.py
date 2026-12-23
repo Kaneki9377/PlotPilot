@@ -16,7 +16,7 @@ from pathlib import Path
 
 import pandas as pd
 
-MAX_UPLOAD_BYTES = 100 * 1024 * 1024  # 100 MB, as in the proposal
+MAX_UPLOAD_BYTES = 100 * 1024 * 1024  # 100 MB
 TEXT_EXTENSIONS = {".csv", ".tsv", ".txt"}
 EXCEL_EXTENSIONS = {".xlsx", ".xlsm"}
 _ENCODINGS = ("utf-8-sig", "cp1252", "latin-1")

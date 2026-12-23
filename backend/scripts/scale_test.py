@@ -1,4 +1,4 @@
-"""How long each stage takes as a file grows (proposal: up to one million rows).
+"""How long each stage takes as a file grows, up to one million rows.
 
 Builds larger copies of a test dataset by sampling its rows (keeping the 11 columns that matter for
 charts, so a million rows stay under the 100 MB upload limit), varying sales and profit slightly so
@@ -24,7 +24,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 
 
-# Columns kept so that one million rows stay under the 100 MB upload limit from the proposal
+# Columns kept so that one million rows stay under the 100 MB upload limit
 NARROW = ["Order Date", "Ship Mode", "Segment", "State", "Region", "Category", "Sub-Category",
           "Sales", "Quantity", "Discount", "Profit"]
 

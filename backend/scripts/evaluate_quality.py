@@ -1,4 +1,4 @@
-"""Effect of the quality-aware adjustment (proposal Sec. III.L).
+"""Effect of the quality-aware adjustment.
 
 For each dataset and its copy with injected errors, ranks the charts twice: with the adjustment (the
 normal score) and without it (the score before the reliability factor and penalties). Counts the
@@ -48,7 +48,7 @@ def main():
     ap.add_argument("--files", nargs="*", default=FILES)
     ap.add_argument("--seed", type=int, default=42)
     ap.add_argument("--missing", type=float, default=0.05,
-                    help="share of each numeric column removed in the corrupted copy (default 5%%, as in Update #2)")
+                    help="share of each numeric column removed in the corrupted copy (default 5%%)")
     ap.add_argument("--out")
     a = ap.parse_args()
     out = {}

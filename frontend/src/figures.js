@@ -1,5 +1,5 @@
 // Turns a chart spec from the server (data already aggregated there) into a Plotly figure.
-// Design rules from the proposal: color-blind-safe colors, one number format, sorted bars,
+// Design rules: color-blind-safe colors, one number format, sorted bars,
 // an average reference line, minimal gridlines, and only the most important value highlighted.
 import { fmt, pct } from "./format.js";
 

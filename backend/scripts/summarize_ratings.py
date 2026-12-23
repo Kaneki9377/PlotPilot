@@ -1,4 +1,4 @@
-"""Summaries of the dashboard ratings and the System Usability Scale (proposal Sec. III.L).
+"""Summaries of the dashboard ratings and the System Usability Scale.
 
 dashboard_ratings.csv  rater, dataset, usefulness, readability, chart_types, coverage, kpi_readiness (1-5)
 sus_responses.csv      participant, q1 ... q10 (1 = strongly disagree ... 5 = strongly agree)

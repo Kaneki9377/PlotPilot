@@ -1,4 +1,4 @@
-"""Chart-selection hit rate (proposal Sec. III.L).
+"""Chart-selection hit rate.
 
 Raters pick the 8 most useful charts for each dataset from evaluation/chart_choice_<dataset>.md and
 record them in evaluation/rater_choices.csv (columns: rater, dataset, item). PlotPilot's top 8 are the

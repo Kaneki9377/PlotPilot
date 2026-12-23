@@ -1,6 +1,6 @@
-# Evaluation kit (Week 7)
+# Evaluation kit
 
-Everything needed to answer the six evaluation questions of the proposal (Sec. III.L). Scripts are run
+Everything needed to evaluate PlotPilot, including the parts that need human raters. Scripts are run
 from `backend/` and write their results to `results/`.
 
 | Question | What to do | Files | Script |
@@ -20,7 +20,7 @@ used while developing or tuning PlotPilot. Report their results separately from 
 datasets: they show how PlotPilot does on data its rules were not adjusted to. Do not change PlotPilot's
 rules after looking at their results, or they stop being held out.
 
-`datasets/extra/` holds seven more public datasets that were used in Week 6 to find and fix problems,
+`datasets/extra/` holds seven more public datasets that were used to find and fix problems,
 so they count as development data.
 
 ## 1. Type detection
@@ -38,8 +38,8 @@ PlotPilot detected first):
 | identifier | an ID or code that names a row or entity (order ID, site ID) |
 | text | free text or labels with too many different values to chart |
 
-The proposal asks for 30 to 50 columns; the sheet lists all 99 columns of the six datasets, so you may
-label all of them or a subset (blank rows are skipped). Leave a note when a column could reasonably have
+The sheet lists all 99 columns of the six datasets; label
+all of them or a subset of at least 30 to 50 (blank rows are skipped). Leave a note when a column could reasonably have
 two labels.
 
 ## 2. Chart selection (hit rate)
@@ -70,5 +70,5 @@ See `usability_study.md` for the tasks and the SUS questionnaire.
 lists (overwriting them, so do it before anyone fills them in). The chart list order is random but fixed
 by `--seed`.
 
-Data sources for the citation list: vega-datasets (github.com/vega/vega-datasets), seaborn-data
+Data sources: vega-datasets (github.com/vega/vega-datasets), seaborn-data
 (github.com/mwaskom/seaborn-data), plotly datasets (github.com/plotly/datasets).

@@ -1,4 +1,4 @@
-# Usability study (proposal Sec. III.L)
+# Usability study
 
 Five to eight participants, including people who do not program. Each session takes about 20 minutes.
 Run PlotPilot as a single server on your laptop (`DEPLOY.md`, option 2) so the network cannot get in the way.
@@ -31,8 +31,8 @@ Note for each task: completed (yes / with help / no) and roughly how long it too
 ## SUS questionnaire
 
 Ask the participant to answer right after the tasks, without discussing first. Each statement is answered
-from 1 (strongly disagree) to 5 (strongly agree). These are the ten standard SUS statements [Brooke, ref. 20
-in the proposal]:
+from 1 (strongly disagree) to 5 (strongly agree). These are the ten standard SUS statements (Brooke,
+"SUS: a quick and dirty usability scale", 1996):
 
 1. I think that I would like to use this system frequently.
 2. I found the system unnecessarily complex.

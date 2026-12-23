@@ -1,4 +1,4 @@
-"""Week 7: fixes found during evaluation, weights, leaving flagged values out, and the ethics changes."""
+"""Column types, wording, weights, leaving flagged values out, personal data, deletion and parallel processing."""
 import numpy as np
 import pandas as pd
 

@@ -1,4 +1,4 @@
-"""Type detection accuracy against hand labels (proposal Sec. III.L).
+"""Type detection accuracy against hand labels.
 
 Reads evaluation/column_labels.csv (fill in the `label` column first; blank rows are skipped), runs
 PlotPilot's type detection on each dataset and reports accuracy overall, per dataset, per type, a

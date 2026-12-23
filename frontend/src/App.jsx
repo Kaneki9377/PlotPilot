@@ -210,7 +210,7 @@ export default function App() {
           </section>
         )}
       </main>
-      <footer className="foot">PlotPilot · CPSC-59000 project · Week 7 build</footer>
+      <footer className="foot">PlotPilot</footer>
     </div>
   );
 }

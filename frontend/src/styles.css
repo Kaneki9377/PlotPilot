@@ -162,7 +162,7 @@ tr:last-child td { border-bottom: none; }
 .group > summary h3 { margin: 0; }
 .group-counts { display: flex; gap: 6px; }
 
-/* ---------- Weeks 5-6: charts, recommend list and dashboard ---------- */
+/* ---------- charts, recommend list and dashboard ---------- */
 :root { --chart-main: #0072B2; --chart-soft: #b9c6d8; --up: #007a5a; --down: #b34700; }
 @media (prefers-color-scheme: dark) {
   :root { --chart-main: #56B4E9; --chart-soft: #3b4a63; --up: #5fd3a4; --down: #ff9d5c; }
@@ -256,7 +256,7 @@ tr:last-child td { border-bottom: none; }
   .rec-side { align-items: flex-start; }
 }
 
-/* Week 7 */
+/* data notes, personal-data badge, delete button */
 .kpi-note { font-size: 12px; color: var(--flag); line-height: 1.35; }
 .badge.pii { margin-left: 8px; font-size: 11px; }
 .btn.danger { color: var(--flag); border-color: var(--flag); }

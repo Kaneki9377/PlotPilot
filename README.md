@@ -2,7 +2,7 @@
 
 PlotPilot turns a raw table (CSV, Excel or Google Sheet) into a cleaned dataset, recommended charts, or an interactive dashboard, without writing code.
 
-**Status (Week 7, final):** all three modes work. **Dashboard** (default) cleans and analyzes the data and builds an interactive dashboard; **Recommend charts** shows the top 10 charts with the rule that chose each one; **Clean only** returns the cleaned data and the cleaning report. Week 7 evaluated PlotPilot, fixed what the evaluation found, added weights, a switch to leave flagged values out of totals, parallel processing for large files, personal-data warnings and "Delete my data", and a version that runs entirely in the browser on GitHub Pages (see `WEEK7_CHANGES.md`).
+It has three modes: **Dashboard** (default) cleans and analyzes the data and builds an interactive dashboard; **Recommend charts** shows the top 10 charts with the rule that chose each one; **Clean only** returns the cleaned data and the cleaning report. It runs entirely in the browser on GitHub Pages, or with a Python server that uses all processor cores for large files.
 
 ## Start here
 
@@ -14,13 +14,8 @@ PlotPilot turns a raw table (CSV, Excel or Google Sheet) into a cleaned dataset,
 | The user interface | `frontend/src/` (React): `App.jsx` and `components/` |
 | How it runs on GitHub Pages without a server | `backend/plotpilot/browser.py`, `frontend/public/pyworker.js`, `.github/workflows/pages.yml`, `DEPLOY.md` |
 | Tests (137) | `backend/tests/` |
-| How the report's numbers were produced | `backend/scripts/` (evaluation scripts) and `results/` (their output) |
-| What changed in Weeks 6 and 7 | `WEEK6_CHANGES.md`, `WEEK7_CHANGES.md` |
+| How well it works, and how that was measured | `docs/evaluation.md`; `backend/scripts/` (evaluation scripts) and `results/` (their output) |
 | Data and the human-evaluation kit | `datasets/`, `evaluation/` |
-
-About half of the files were written for the project (Python and React code, tests, scripts and notes); the
-rest are public datasets, files produced by the evaluation scripts (`results/`, `evaluation/`), screenshots
-(`docs/`) and map outlines (`frontend/public/topojson/`).
 
 **Two ways to use it**
 
@@ -58,7 +53,7 @@ backend/
     summarize_ratings.py   dashboard ratings and SUS scores
     build_browser.py       adds Pyodide and the Python code to a static build (GitHub Pages)
   requirements-browser.txt pure-Python libraries added to the browser version
-  tests/            pytest suite (136 tests)
+  tests/            pytest suite (137 tests)
 frontend/           React + Vite single-page app; charts drawn with Plotly.js
   src/figures.js    turns a chart from the server into a Plotly figure (colors, number format, tooltips)
   src/export.js     standalone HTML export of a dashboard
@@ -72,7 +67,7 @@ results/            evaluation output (evaluation.json, scale_test.json, quality
 .github/workflows/pages.yml   builds the browser version and publishes it to GitHub Pages on every push
 .devcontainer/      GitHub Codespaces set-up for the full server version
 DEPLOY.md           how the GitHub Pages, Codespaces and laptop versions are set up
-docs/               wireframes, data model, screenshots
+docs/               evaluation results, wireframes, data model, screenshots
 ```
 
 ## Run it
@@ -99,7 +94,7 @@ To try the browser version locally: build it with `VITE_BROWSER=1 npm run build`
 
 ```bash
 cd backend
-pytest                                    # 136 unit and API tests
+pytest                                    # 137 unit and API tests
 python scripts/scale_test.py --files ../datasets/big/superstore_1000000.csv --compare-cores   # one core vs all cores
 python scripts/dashboard_check.py ../datasets/*.csv ../datasets/extra/*.csv   # end-to-end Dashboard mode
 python scripts/scale_test.py --out ../results/scale_test.json                 # 10,000 to 1,000,000 rows
@@ -143,7 +138,7 @@ Undo is implemented by re-running the pipeline from the original file with that 
 All calculations run on the back end; the browser only draws what it receives.
 
 1. **Analysis** (`analysis.py`) finds the column roles (measures, categories, a date column, places, hierarchies such as Category > Sub-Category) and turns patterns into scored insights: the overall change over time and the largest rise, rank correlations between measures, differences between groups (eta squared, or the share of the total for sums), the most common categories, and the shape of each distribution. Measures named like sales, profit, quantity or population are added up; rates, prices and averages are averaged; panel data (one series per country or stock) is always averaged, and when at least 10% of the series start or stop partway, averages over time use only the series with data in most periods, so a stock that joins later does not look like a price rise.
-2. **Chart candidates** (`charts.py`) follow the chart library in the proposal: line, area and column charts over time; multi-line and stacked area by group (five lines at most); sorted bars (top 10 above 15 categories); donuts (five parts or fewer of a whole); histograms; scatter plots with a trend line (2,000 points at most); bubble charts; correlation heatmaps; grouped bars; filled maps for states and countries; point maps; waterfall charts; top-N tables. No 3D. Simple charts are preferred: a hierarchy (Category > Sub-Category) is a sorted bar chart of the parent that drills down to the children on click; a filled map is drawn only for a numeric measure by place (sales by state, a rate by country), never for a count of rows, and is not repeated as a bar chart; a count heatmap only when both categories have five or more values; treemaps, sunbursts and box plots of a single column are never chosen automatically (they stay in each chart's chart-type menu). A box plot by category replaces the bar chart only when it shows what averages hide: similar medians but spreads that differ four times or more, or skewed data where a few extreme values make a group look highest on average while its median is in the lower half (at most 8 categories with 20 rows each).
+2. **Chart candidates** (`charts.py`) are line, area and column charts over time; multi-line and stacked area by group (five lines at most); sorted bars (top 10 above 15 categories); donuts (five parts or fewer of a whole); histograms; scatter plots with a trend line (2,000 points at most); bubble charts; correlation heatmaps; grouped bars; filled maps for states and countries; point maps; waterfall charts; top-N tables. No 3D. Simple charts are preferred: a hierarchy (Category > Sub-Category) is a sorted bar chart of the parent that drills down to the children on click; a filled map is drawn only for a numeric measure by place (sales by state, a rate by country), never for a count of rows, and is not repeated as a bar chart; a count heatmap only when both categories have five or more values; treemaps, sunbursts and box plots of a single column are never chosen automatically (they stay in each chart's chart-type menu). A box plot by category replaces the bar chart only when it shows what averages hide: similar medians but spreads that differ four times or more, or skewed data where a few extreme values make a group look highest on average while its median is in the lower half (at most 8 categories with 20 rows each).
 3. **Scoring:** 40% a readability prior for the chart type and 60% the strength of the insight it shows, plus a small bonus for the most important measures.
 4. **Quality-aware adjustment:** the score is multiplied by 0.5 + 0.5 x the lowest reliability of the chart's columns (from the cleaning step). A chart gets a data note when 5% or more of a column was filled in, 10% or more is missing, or 2% or more was flagged; and PlotPilot recomputes the finding without the filled-in values. If a trend changes direction or by a fifth or more of its size (and at least 5 points), or the top category changes, the note says so ("Without the filled-in values the change would be +7.9% instead of -31%") and the score drops a further 20%.
 5. **Recommend mode** shows the top 10 with at most two charts of one type and three per column, and never two views of the same finding (a histogram and a box plot of one measure, or a bar and a box plot of one measure by the same category).
@@ -200,4 +195,4 @@ Without these, everything except Google Drive works, and the Drive panel says it
 
 ## AI assistance
 
-AI coding assistants were used as development helpers (routine code, tests, debugging, documentation), as described in the proposal. All code was reviewed and is covered by the test suite.
+AI coding assistants were used as development helpers (routine code, tests, debugging, documentation). All code was reviewed and is covered by the test suite.

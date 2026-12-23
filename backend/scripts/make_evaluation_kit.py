@@ -1,4 +1,4 @@
-"""Create the files for the Week 7 evaluation (proposal Sec. III.L) in the evaluation/ folder.
+"""Create the files for the human evaluation in the evaluation/ folder.
 
 * column_labels.csv: every column of the test datasets with example values and an empty `label`
   column, for labeling semantic types by hand without seeing what PlotPilot detected.
